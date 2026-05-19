@@ -24,7 +24,7 @@ Social media helps people stay in touch with family and friends, even if they li
 Many people find emotional support on social media through friends, groups, and communities. Sharing feelings online can help reduce stress and make people feel understood. It also creates a sense of belonging during difficult times.
 
 ### Mental Health Awareness
-Social media spreads awareness about mental health issues like stress, anxiety, and depression. People can learn about symptoms, treatments, and self-care tips. This helps reduce stigma and encourages people to seek help.
+Social media spreads awareness about mental health issues like stress, [anxiety](https://broadtherapy.ca/anxiety/), and depression. People can learn about symptoms, treatments, and self-care tips. This helps reduce stigma and encourages people to seek help.
 
 ### Learning Opportunities
 Social media provides access to educational content, including mental health tips and expert advice. People can learn new coping strategies and improve their daily habits. It also helps users stay informed about healthy lifestyle choices.
